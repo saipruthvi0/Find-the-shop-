@@ -1,0 +1,19 @@
+{
+  "name": "webapp",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "npx vercel dev",
+    "deploy": "npm run build && npx vercel deploy --prebuilt --prod"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "hono": "^4.12.12"
+  },
+  "devDependencies": {
+    "@hono/vite-build": "^1.11.1",
+    "@hono/vite-dev-server": "^0.18.3",
+    "vite": "^6.3.5"
+  }
+}
